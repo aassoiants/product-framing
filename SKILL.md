@@ -39,7 +39,7 @@ user already know the answer here?
 When in doubt, go through. The gate is fast. Building the wrong
 thing is not.
 
-## Move 1: The Job
+## The Job
 
 Get to a job statement. The goal is one sentence both sides agree on.
 
@@ -68,7 +68,7 @@ matters because [cost]."
 One sentence. Solution-independent. If it contains a product name
 or a technology, it's not done yet.
 
-## Move 2: The Frame
+## The Frame
 
 Once the job is confirmed, bound it. Still conversational, still
 producing understanding, not a document.
@@ -78,7 +78,7 @@ What's in scope? What's explicitly out? Name both sides.
 The things you say "not now" to are as important as the things
 you say yes to. Out-of-scope isn't failure, it's a decision.
 
-Present as a table. Scannable without becoming a document.
+Present as numbered lists. Scannable without becoming a document.
 
 ### KNOW / BELIEVE
 What's ground truth? Things you can point to as fact.
@@ -92,13 +92,13 @@ it doesn't hold. This directly drives where brainstorming should
 focus first.
 
 ### Output
-A short table of boundaries (in/out) and a short table of
-knowns vs. assumptions, with the killer assumption named.
+Numbered lists for boundaries (in/out) and knowns vs.
+assumptions, with the killer assumption named.
 
 ## Handoff
 
-When both moves are done and the user confirms the frame, hand
-off to brainstorming. The killer assumption from Move 2 should
+When both steps are done and the user confirms the frame, hand
+off to brainstorming. The killer assumption from The Frame should
 drive where brainstorming starts. Solve for the riskiest bet
 first, not the most interesting feature.
 
