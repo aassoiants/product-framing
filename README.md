@@ -44,7 +44,7 @@ You're already building fast. Build right.
 ## Install
 
 ```bash
-npx skills add aarte/product-framing
+npx skills add aassoiants/product-framing
 ```
 
 Or copy `SKILL.md` to your `~/.claude/skills/` directory.
